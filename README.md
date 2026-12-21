@@ -39,6 +39,10 @@ finding-retest --help          # or: python -m finding_retest --help
 | `assess(reference, null, models, cut=CUT, z=Z)` |
 | `plan_items(reference, null, n_models, kind="rate", base=None, lo=0.1, hi=0.5, detect=0.9, false=0.05, cap=10 ** 7)` |
 
+## Worked example
+
+[docs/examples/walkthrough.ipynb](docs/examples/walkthrough.ipynb) applies the tool to data outside its case study, step by step, with outputs.
+
 ## When to trust it
 
 Every result from this tool is scoped to the case study's simulation. The docstring below, copied verbatim from the reviewed code, says when to trust it and when not to.
