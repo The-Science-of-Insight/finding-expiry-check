@@ -1,6 +1,8 @@
 {
- "repo": "finding-retest",
- "dist": "soi-finding-retest",
+ "repo": "finding-expiry-check",
+ "dist": "soi-finding-expiry-check",
+ "module": "finding_expiry_check",
+ "old_repo": "finding-retest",
  "tool": "finding_retest",
  "version": "0.1.0",
  "domain": "evals",

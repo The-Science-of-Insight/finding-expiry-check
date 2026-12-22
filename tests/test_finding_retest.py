@@ -11,7 +11,7 @@ import tempfile
 import numpy as np
 
 inv = load_study()
-import finding_retest as fr
+import finding_expiry_check as fr
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 

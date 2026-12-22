@@ -1,7 +1,7 @@
 """Benchmark case for finding_retest: make(n, rng) returns a zero-argument call to time."""
 import numpy as np
 
-import finding_retest as tool
+import finding_expiry_check as tool
 
 SIZES = {"small": 200, "large": 5000}
 

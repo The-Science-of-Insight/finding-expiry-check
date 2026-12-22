@@ -1,8 +1,8 @@
-site_name: finding-retest
+site_name: finding-expiry-check
 site_description: "Simulated cheap retests often misjudge whether findings with small published effects expired"
-site_url: https://the-science-of-insight.github.io/finding-retest/
-repo_url: https://github.com/The-Science-of-Insight/finding-retest
-repo_name: The-Science-of-Insight/finding-retest
+site_url: https://the-science-of-insight.github.io/finding-expiry-check/
+repo_url: https://github.com/The-Science-of-Insight/finding-expiry-check
+repo_name: The-Science-of-Insight/finding-expiry-check
 theme:
   name: material
   features: [content.code.copy]

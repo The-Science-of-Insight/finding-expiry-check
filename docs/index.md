@@ -1,22 +1,24 @@
-# finding-retest
+# finding-expiry-check
 
-[![CI](https://github.com/The-Science-of-Insight/finding-retest/actions/workflows/ci.yml/badge.svg)](https://github.com/The-Science-of-Insight/finding-retest/actions/workflows/ci.yml)
-[![PyPI](https://img.shields.io/pypi/v/soi-finding-retest.svg)](https://pypi.org/project/soi-finding-retest/)
-[![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](https://github.com/The-Science-of-Insight/finding-retest/blob/main/LICENSE)
+[![CI](https://github.com/The-Science-of-Insight/finding-expiry-check/actions/workflows/ci.yml/badge.svg)](https://github.com/The-Science-of-Insight/finding-expiry-check/actions/workflows/ci.yml)
+[![PyPI](https://img.shields.io/pypi/v/soi-finding-expiry-check.svg)](https://pypi.org/project/soi-finding-expiry-check/)
+[![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](https://github.com/The-Science-of-Insight/finding-expiry-check/blob/main/LICENSE)
 ![Status](https://img.shields.io/badge/status-prototype%2C%20simulation--tested-orange)
 
 **Simulated cheap retests often misjudge whether findings with small published effects expired.**
 
 finding_retest is a Python tool: given a finding's published and no-effect values and per-model retest counts (or values with standard errors), it returns the expiry verdict, an interval verdict that can say undetermined, the point verdict's chances of catching findings that kept a tenth and expiring those that kept half, and items needed. Tested only in simulation.
 
+In its case study, and in the docstring below, this tool is called `finding_retest`. Import it as `finding_expiry_check`.
+
 A product of [The Science of Insight](https://github.com/The-Science-of-Insight). It came out of a published
-Agentic evaluation case study (2026-12-11): [overview](https://insight.agenticstandardmodel.ai/evals/2026-12-11/case/) · [paper](https://insight.agenticstandardmodel.ai/evals/2026-12-11/paper/) ·
-[software](https://insight.agenticstandardmodel.ai/evals/2026-12-11/software/) · [research log](https://insight.agenticstandardmodel.ai/evals/2026-12-11/log/).
+Agentic evaluation case study (2026-12-11): [overview](https://insight.agenticstandardmodel.ai/evals/2026-12-11/case/) · [paper](https://insight.agenticstandardmodel.ai/evals/2026-12-11/case/paper/) ·
+[software](https://insight.agenticstandardmodel.ai/evals/2026-12-11/case/software/) · [knowledge graph](https://insight.agenticstandardmodel.ai/evals/2026-12-11/case/graph/).
 
 ## Install
 
 ```bash
-pip install soi-finding-retest
+pip install soi-finding-expiry-check
 ```
 
 numpy is the only dependency (pandas optional). Python 3.10 or newer.
@@ -24,11 +26,11 @@ numpy is the only dependency (pandas optional). Python 3.10 or newer.
 ## Use
 
 ```python
-import finding_retest
+import finding_expiry_check
 ```
 
 ```bash
-finding-retest --help          # or: python -m finding_retest --help
+finding-expiry-check --help          # or: python -m finding_expiry_check --help
 ```
 
 | Function |
@@ -38,6 +40,10 @@ finding-retest --help          # or: python -m finding_retest --help
 | `measure(r, name)` |
 | `assess(reference, null, models, cut=CUT, z=Z)` |
 | `plan_items(reference, null, n_models, kind="rate", base=None, lo=0.1, hi=0.5, detect=0.9, false=0.05, cap=10 ** 7)` |
+
+## Worked example
+
+[docs/examples/walkthrough.ipynb](examples/walkthrough.ipynb) applies the tool to data outside its case study, step by step, with outputs.
 
 ## When to trust it
 
@@ -130,7 +136,7 @@ python benchmarks/bench.py
 
 ## Documentation
 
-[https://the-science-of-insight.github.io/finding-retest/](https://the-science-of-insight.github.io/finding-retest/) (built from `docs/` with `mkdocs serve`).
+[https://the-science-of-insight.github.io/finding-expiry-check/](https://the-science-of-insight.github.io/finding-expiry-check/) (built from `docs/` with `mkdocs serve`).
 
 ## Releases
 

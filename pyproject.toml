@@ -3,7 +3,7 @@ requires = ["hatchling>=1.25"]
 build-backend = "hatchling.build"
 
 [project]
-name = "soi-finding-retest"
+name = "soi-finding-expiry-check"
 version = "0.1.0"
 description = "Simulated cheap retests often misjudge whether findings with small published effects expired. From a Science of Insight case study; tested in simulation."
 readme = "README.md"
@@ -28,19 +28,19 @@ dependencies = ["numpy>=1.24"]
 pandas = ["pandas>=1.5"]
 test = ["pytest>=7", "pytest-xdist>=3", "pandas>=1.5"]
 docs = ["mkdocs-material>=9.5"]
-dev = ["soi-finding-retest[test,docs]", "build>=1.2", "twine>=5", "ruff>=0.5"]
+dev = ["soi-finding-expiry-check[test,docs]", "build>=1.2", "twine>=5", "ruff>=0.5"]
 
 [project.scripts]
-finding-retest = "finding_retest.__main__:run"
+finding-expiry-check = "finding_expiry_check.__main__:run"
 
 [project.urls]
-Homepage = "https://github.com/The-Science-of-Insight/finding-retest"
-Documentation = "https://the-science-of-insight.github.io/finding-retest/"
+Homepage = "https://github.com/The-Science-of-Insight/finding-expiry-check"
+Documentation = "https://the-science-of-insight.github.io/finding-expiry-check/"
 "Case study" = "https://insight.agenticstandardmodel.ai/evals/2026-12-11/case/"
-Issues = "https://github.com/The-Science-of-Insight/finding-retest/issues"
+Issues = "https://github.com/The-Science-of-Insight/finding-expiry-check/issues"
 
 [tool.hatch.build.targets.wheel]
-packages = ["src/finding_retest"]
+packages = ["src/finding_expiry_check"]
 
 [tool.hatch.build.targets.sdist]
 include = ["src", "tests", "benchmarks", "docs", "README.md", "LICENSE", "CHANGELOG.md", "mkdocs.yml"]
